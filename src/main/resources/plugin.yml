@@ -1,0 +1,20 @@
+name: HollowCommands
+version: ${project.version}
+main: com.hollow.hollowcommands.HollowCommands
+api-version: '1.21'
+description: Oyuncu susturma ve komut mesajı gizleme
+softdepend: [voicechat]
+
+commands:
+  hollowcommands:
+    description: HollowCommands ana komutu
+    usage: /HollowCommands <Mute|Unmute|MuteCommands> [oyuncu_adı]
+    permission: hollowcommands.admin
+
+permissions:
+  hollowcommands.admin:
+    description: HollowCommands komutlarını kullanma izni
+    default: op
+  hollowcommands.bypass:
+    description: Herkesi susturma (Mute) komutundan etkilenmez
+    default: op
